@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Célula Interactiva 3D</title>
+  <!-- Script oficial de Google Model Viewer -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #111827;
+      color: #f9fafb;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    header {
+      padding: 1rem;
+      text-align: center;
+      background-color: #1f2937;
+      border-bottom: 1px solid #374151;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+    model-viewer {
+      width: 100%;
+      flex: 1;
+      background-color: #111827;
+      --poster-color: transparent;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Modelo 3D: Partes de la Célula</h1>
+  </header>
+
+  <!-- Pega aquí tu etiqueta <model-viewer> exportada del editor -->
+
+<model-viewer src="celula_animal.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+    <button class="Hotspot" slot="hotspot-1" data-position="-1.2499429273197147m 25.461574707154618m 5.274842350533639m" data-normal="-0.00170058218839452m -0.0012350037723280727m 0.9999977913905126m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">NÚCLEO</div>
+    </button><button class="Hotspot" slot="hotspot-2" data-position="11.78172749073331m 20.731490165015057m 10.166837137032267m" data-normal="-4.509159691489267e-8m 0.9574828376925758m 0.2884902347119758m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">MEMBRANA PLASMÁTICA</div>
+    </button><button class="Hotspot" slot="hotspot-3" data-position="-5.709443471072099m 18.35730950481719m 9.603584509256239m" data-normal="-4.509160062172504e-8m 0.9574828376925768m 0.28849023471197227m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">CITOPLASMA</div>
+    </button><button class="Hotspot" slot="hotspot-4" data-position="-7.005735609166111m 19.739667164496012m 14.338400826768806m" data-normal="0.31511438973984995m 0.04334563199715572m 0.9480633299340553m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">MITOCONDRIA</div>
+    </button><button class="Hotspot" slot="hotspot-5" data-position="0.9103514480829826m 19.47598592795517m 13.424950113331489m" data-normal="0.19665305800085797m -0.2855545130447239m 0.93796918651878m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">APARATO DE GOLGI</div>
+    </button><button class="Hotspot" slot="hotspot-6" data-position="5.43929599907702m 19.30931863134083m 15.68472349631702m" data-normal="0.005822472705049561m 0.9492919731732631m 0.31434192924331916m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">RIBOSOMAS</div>
+    </button><button class="Hotspot" slot="hotspot-7" data-position="-5.7286736429868315m 20.617882885265573m 6.378064083913097m" data-normal="0.11452017102426708m 0.7246390262589381m 0.679546475269404m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">RETÍCULO ENDOPLASMÁTICO</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
+
+</body>
+</html>
